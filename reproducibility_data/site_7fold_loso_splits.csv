@@ -1,0 +1,8 @@
+site_id,nominal_cam_height_m,recordings
+S1_high_erqi,,Video-01;Video-02;Video-10
+S2_hankou_low,,Video-03;Video-04
+S3_wuchang_mid,,Video-05;Video-06;Video-07
+S4_S6_wuchang_low,,Video-08;Video-09;Video-11;Video-12;Video-13;Video-14;Video-15
+S7_upstream_low,,Video-16;Video-17;Video-18
+S8_shore_nov,,Video-19;Video-20;Video-21;Video-22
+S9_shore_nov20,,Video-23;Video-24;Video-25;Video-26

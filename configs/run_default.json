@@ -1,0 +1,55 @@
+{
+  "config_version": "1.0",
+  "mode": "ais_vision_fusion",
+  "seed": 2026,
+  "calibration": {
+    "enable_decoupled_pose_and_water_level": true,
+    "enable_online_ais_recalibration": true,
+    "online_recal_min_high_conf_matches": 8,
+    "online_recal_every_n_matches": 6,
+    "high_conf_match_threshold": 0.72,
+    "high_conf_max_ais_age_s": 12.0,
+    "reg_max_median_px": 5.5,
+    "reg_min_inliers": 12,
+    "reg_recovery_confirm_frames": 3
+  },
+  "estimation": {
+    "ais_fresh_s": 15.0,
+    "ais_max_extrap_s": 180.0,
+    "ais_pos_sig_m": 12.0,
+    "ais_vel_sig_ms": 0.45,
+    "vision_bearing_sig_rad": 0.012,
+    "vision_min_range_sig_m": 14.0,
+    "vision_max_range_sig_m": 450.0,
+    "occlusion_max_extrap_s": 30.0,
+    "imm_q_steady": 0.0018,
+    "imm_q_maneuver": 0.045,
+    "imm_p_stay": 0.97,
+    "progressive_length_min_samples": 3,
+    "progressive_length_window": 25
+  },
+  "prediction": {
+    "horizons_s": [30.0, 60.0, 120.0],
+    "dt_roll_s": 2.0,
+    "n_particles": 128,
+    "fairway_soft_gain": 0.05,
+    "fairway_anomaly_lateral_m": 180.0,
+    "drift_angle_anomaly_deg": 22.0,
+    "response_delay_s": 20.0
+  },
+  "risk": {
+    "confirm_frames": 3,
+    "release_frames": 5,
+    "tier1_p_enter": 0.08,
+    "tier2_p_enter": 0.25,
+    "tier3_p_enter": 0.45,
+    "cpa_warn_m": 55.0,
+    "cpa_high_m": 25.0,
+    "preserve_active_event_on_quality_loss": true
+  },
+  "quality": {
+    "min_laplacian_var": 18.0,
+    "min_contrast_std": 14.0,
+    "max_glare_frac": 0.45
+  }
+}

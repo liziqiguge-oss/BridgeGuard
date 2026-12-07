@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "datum": {
+    "name": "Wuhan_Yangtze_Local_EN",
+    "lat0": 30.6168,
+    "lon0": 114.3314,
+    "river_axis_deg_cw_from_north": 42.0,
+    "water_datum_note": "Local East-North metric plane; camera height_m is vertical distance above active river water surface (z_cam_datum - z_water_m)."
+  },
+  "bridges": {
+    "wuhan_erqi": {
+      "bridge_id": "wuhan_erqi",
+      "name": "武汉二七长江大桥",
+      "source": "Public WGS-84 bridge center (30.627605N, 114.342012E; 616m twin main spans, 209m pylons). Awaiting RTK bridge survey for millimeter control-point lock.",
+      "survey_verified": false,
+      "deck_height_m": 36.0,
+      "pylon_height_m": 209.0,
+      "deck_width_m": 32.0,
+      "piers": [
+        {"id": "P1", "name": "汉口引桥墩 #1", "lon": 114.33260, "lat": 30.63440, "radius_x_m": 15.0, "radius_z_m": 20.0, "fender_margin_m": 8.0, "is_pylon": false},
+        {"id": "P2", "name": "汉口引桥墩 #2", "lon": 114.33460, "lat": 30.63295, "radius_x_m": 15.0, "radius_z_m": 20.0, "fender_margin_m": 8.0, "is_pylon": false},
+        {"id": "T1", "name": "二七桥北主塔墩", "lon": 114.33682, "lat": 30.63087, "radius_x_m": 22.0, "radius_z_m": 28.0, "fender_margin_m": 14.0, "is_pylon": true},
+        {"id": "T2", "name": "二七桥江中主塔墩", "lon": 114.34201, "lat": 30.62761, "radius_x_m": 22.0, "radius_z_m": 28.0, "fender_margin_m": 14.0, "is_pylon": true},
+        {"id": "T3", "name": "二七桥武昌主塔墩", "lon": 114.34720, "lat": 30.62434, "radius_x_m": 22.0, "radius_z_m": 28.0, "fender_margin_m": 14.0, "is_pylon": true}
+      ],
+      "fairways": [
+        {"id": "FW_MAIN", "name": "主通航孔 (616m)", "lon": 114.33942, "lat": 30.62924, "half_width_m": 265.0},
+        {"id": "FW_AUX_E", "name": "武昌主通航孔 (616m)", "lon": 114.34461, "lat": 30.62597, "half_width_m": 265.0}
+      ]
+    }
+  },
+  "sites": {
+    "S1_high_erqi": {
+      "description": "武汉长江二桥高机位 (约20m，俯视下游二七长江大桥)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-01", "Video-02", "Video-10"],
+      "structural_control_points": {
+        "Video-10": [
+          {"id": "T1_base", "pier_id": "T1", "elev_m": 0.0,   "u": 1812.0, "v": 678.0, "role": "waterline", "survey_verified": false},
+          {"id": "T1_deck", "pier_id": "T1", "elev_m": 36.0,  "u": 1812.0, "v": 648.0, "role": "structure", "survey_verified": false},
+          {"id": "T1_top",  "pier_id": "T1", "elev_m": 209.0, "u": 1812.0, "v": 512.0, "role": "structure", "survey_verified": false},
+          {"id": "T2_base", "pier_id": "T2", "elev_m": 0.0,   "u": 2313.0, "v": 687.0, "role": "waterline", "survey_verified": false},
+          {"id": "T2_deck", "pier_id": "T2", "elev_m": 36.0,  "u": 2313.0, "v": 652.0, "role": "structure", "survey_verified": false},
+          {"id": "T2_top",  "pier_id": "T2", "elev_m": 209.0, "u": 2313.0, "v": 508.0, "role": "structure", "survey_verified": false}
+        ]
+      }
+    },
+    "S2_hankou_low": {
+      "description": "汉口江滩低机位 (约3m)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-03", "Video-04"]
+    },
+    "S3_wuchang_mid": {
+      "description": "武昌江岸机位 (约5m，长焦变焦段)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-05", "Video-06", "Video-07"]
+    },
+    "S4_S6_wuchang_low": {
+      "description": "武昌低机位 (约1-5m，同一三脚架含15.4度偏转)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-08", "Video-09", "Video-11", "Video-12", "Video-13", "Video-14", "Video-15"]
+    },
+    "S7_upstream_low": {
+      "description": "桥区上游侧机位 (约5m，含Video-18途中转动)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-16", "Video-17", "Video-18"]
+    },
+    "S8_shore_nov": {
+      "description": "江岸秋季机位 (2022-11-10)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-19", "Video-20", "Video-21", "Video-22"]
+    },
+    "S9_shore_nov20": {
+      "description": "江岸冬季机位 (2022-11-20)",
+      "bridge_id": "wuhan_erqi",
+      "videos": ["Video-23", "Video-24", "Video-25", "Video-26"]
+    }
+  }
+}
